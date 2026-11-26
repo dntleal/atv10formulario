@@ -1,0 +1,171 @@
+
+.pf{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+object-fit: cover;
+}
+
+
+#ima {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+     width: 100%;
+    height: 100%;
+}
+.cl h1 {
+    color: aliceblue;
+
+}
+.cl{
+    color: aliceblue;
+}
+
+#cadastros {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+#cadastros div {
+    background: #ffffff;
+    color: #333;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    border-left: 5px solid #2563eb;
+}
+
+#cadastros p {
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+#cadastros button {
+    padding: 10px 16px;
+    margin: 8px 5px 0 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#cadastros button:first-of-type {
+    background-color: #2563eb;
+    color: white;
+}
+
+#cadastros button:last-of-type {
+    background-color: #dc2626;
+    color: white;
+}
+
+#cadastros button:hover {
+    transform: scale(1.04);
+    opacity: 0.9;
+}#cadastros {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+#cadastros div {
+    background: #ffffff;
+    color: #333;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    border-left: 5px solid #2563eb;
+}
+
+#cadastros p {
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+#cadastros button {
+    padding: 10px 16px;
+    margin: 8px 5px 0 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#cadastros button:first-of-type {
+    background-color: #2563eb;
+    color: white;
+}
+
+#cadastros button:last-of-type {
+    background-color: #dc2626;
+    color: white;
+}
+
+#cadastros button:hover {
+    transform: scale(1.04);
+    opacity: 0.9;
+}#cadastros {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+#cadastros div {
+    background: #ffffff;
+    color: #333;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    border-left: 5px solid #2563eb;
+}
+
+#cadastros p {
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+#cadastros button {
+    padding: 10px 16px;
+    margin: 8px 5px 0 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#cadastros button:first-of-type {
+    background-color: #2563eb;
+    color: white;
+}
+
+#cadastros button:last-of-type {
+    background-color: #dc2626;
+    color: white;
+}
+
+#cadastros button:hover {
+    transform: scale(1.04);
+    opacity: 0.9;
+}
+
+
+
+
+
+
+
+
